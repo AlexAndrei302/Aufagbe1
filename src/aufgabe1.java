@@ -49,15 +49,15 @@ public int[] roundGrades(int[] grades) {
 }
 // 4) Methode: findet die höchste abgerundete Note
 public int maxRoundedGrade(int[] grades) {
-    int[] rounded = roundGrades(grades); // zuerst abrunden
-    int max = rounded[0];                // erste Note als Startwert
+    int[] rounded = roundGrades(grades);
+    int max = rounded[0];
 
-    for (int r : rounded) {              // alle Noten prüfen
-        if (r > max) {                   // wenn größere Note gefunden
-            max = r;                     // dann neuen Maxwert setzen
+    for (int r : rounded) {
+        if (r > max) {
+            max = r;
         }
     }
 
-    return max;                          // Ergebnis zurückgeben
+    return max;
 }
 
