@@ -2,7 +2,7 @@
 
 public class aufgabe1 {
 
-    // 1) Methode: zeigt alle Noten unter 40
+
     public void printInsufficient(int[] grades) {
         System.out.print("Ungenuegend: ");
 
@@ -15,7 +15,7 @@ public class aufgabe1 {
         System.out.println();
     }
 
-    // 2) Methode: berechnet den Durchschnitt der Noten
+
     public double averageGrade(int[] grades) {
         int sum = 0;
 
@@ -27,7 +27,7 @@ public class aufgabe1 {
         return Math.round(avg * 100.0) / 100.0;
     }
 
-    // 3) Methode: rundet Noten nach Uni-Regeln
+
     public int[] roundGrades(int[] grades) {
         int[] result = new int[grades.length];
 
@@ -48,7 +48,7 @@ public class aufgabe1 {
         return result;
     }
 
-    // 4) Methode: findet die höchste abgerundete Note
+
     public int maxRoundedGrade(int[] grades) {
         int[] rounded = roundGrades(grades);
         int max = rounded[0];
@@ -69,13 +69,13 @@ public class aufgabe1 {
 
         System.out.println("---- Aufgabe 1 ----");
 
-        // 1) ungenügende Noten
+
         a1.printInsufficient(grades);
 
-        // 2) Durchschnitt
+
         System.out.println("Durchschnitt: " + a1.averageGrade(grades));
 
-        // 3) gerundete Noten
+
         int[] rounded = a1.roundGrades(grades);
         System.out.print("Gerundet: ");
         for (int r : rounded) {
@@ -83,7 +83,7 @@ public class aufgabe1 {
         }
         System.out.println();
 
-        // 4) höchste gerundete Note
+
         System.out.println("Max gerundet: " + a1.maxRoundedGrade(grades));
     }
 }
