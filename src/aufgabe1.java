@@ -27,4 +27,24 @@ public double averageGrade(int[] grades) {
 
 void main() {
 }
+// 3) Methode: rundet Noten nach Uni-Regeln
+public int[] roundGrades(int[] grades) {
+    int[] result = new int[grades.length];   // neues Array für Ergebnisse
+
+    for (int i = 0; i < grades.length; i++) {
+        int g = grades[i];                   // aktuelle Note holen
+
+        if (g < 38) {                        // Regel: keine Rundung unter 38
+            result[i] = g;
+        } else {
+            int next = ((g / 5) + 1) * 5;     // nächstes Vielfaches von 5
+            if (next - g < 3) {               // wenn Unterschied < 3
+                g = next;                     // dann aufrunden
+            }
+            result[i] = g;                    // Note (gerundet oder nicht) speichern
+        }
+    }
+
+    return result;                            // fertiges Array zurückgeben
+}
 
